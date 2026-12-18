@@ -7,7 +7,7 @@ _items = [
         metadata.name: "dbs"
         spec= {
             crossplane = {
-                version = "2.0.2-up.5"
+                version = "2.5.0-up.1"
                 autoUpgrade.channel = "Rapid"
             }
             defaultConditions: ["Ready"]
